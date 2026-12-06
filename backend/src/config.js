@@ -15,7 +15,7 @@ loadEnv({
 });
 
 const localOrigins = ["http://localhost:5173", "http://localhost:5174"];
-const deploymentOrigins = ["https://chat-app-rho-vert-i30k6wcp7s.vercel.app"];
+const deploymentOrigins = ["https://chat-rahul.vercel.app"];
 const configuredOrigins = (process.env.FRONTEND_URL || "")
   .split(",")
   .map((origin) => origin.trim())
